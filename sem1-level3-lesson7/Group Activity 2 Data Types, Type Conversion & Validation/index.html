@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Activity 2 - Data Types & Conversion</title>
+</head>
+<body>
+
+  <h1>JavaScript Data Types & Conversion</h1>
+
+  <script>
+    // =========================
+    // 1. Get input from user
+    // =========================
+    var userInput = prompt("Enter a value:");
+
+    // =========================
+    // 2. Check original type
+    // =========================
+    console.log("Original Value: " + userInput);
+    console.log("Type Before Conversion: " + typeof userInput);
+
+    // =========================
+    // 3. Convert to number
+    // =========================
+    var convertedValue = Number(userInput);
+
+    // =========================
+    // 4. Check converted type
+    // =========================
+    console.log("Converted Value: " + convertedValue);
+    console.log("Type After Conversion: " + typeof convertedValue);
+
+    // =========================
+    // 5. Display result
+    // =========================
+    alert(
+      "RESULT\n\n" +
+      "Original Value: " + userInput + "\n" +
+      "Type Before: " + typeof userInput + "\n\n" +
+      "Converted Value: " + convertedValue + "\n" +
+      "Type After: " + typeof convertedValue
+    );
+
+    document.write("Original Value: " +userInput + "<br>");
+    document.write("Converted Value: " + convertedValue + "<br>");
+  </script>
+
+</body>
+</html>
