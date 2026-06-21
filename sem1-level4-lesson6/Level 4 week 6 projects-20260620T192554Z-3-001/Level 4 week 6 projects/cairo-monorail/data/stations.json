@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Stadium", "line": "East Nile", "zone": 1 },
+  { "id": 2, "name": "Hisham Barakat", "line": "East Nile", "zone": 1 },
+  { "id": 3, "name": "Nouri Khattab", "line": "East Nile", "zone": 2 },
+  { "id": 4, "name": "Al Hay Al Sabea", "line": "East Nile", "zone": 2 },
+  { "id": 5, "name": "Free Zone", "line": "East Nile", "zone": 2 },
+  { "id": 6, "name": "Mosque of the Marshal Tantawy", "line": "East Nile", "zone": 3 },
+  { "id": 7, "name": "New Cairo", "line": "East Nile", "zone": 3 },
+  { "id": 8, "name": "Administrative Capital", "line": "East Nile", "zone": 4 }
+]
